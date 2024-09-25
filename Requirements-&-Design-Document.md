@@ -31,6 +31,13 @@ In order for the software to run successfully, we will need another external sof
 
 
 ### Assumptions
+* Whether the **users have access or sufficient access to the softwares** to access the bank management system (internet, digital devices)
+* **Availability of Azure** might be affected, because sometimes it will be down for maintenance and this will affect the entire system, so it needs to be ensured that despite all of this, that the system will be available 24/7
+* **The rate at which the number of users increases**, due to the scalability of Azure, it will be able to accommodate the increase in number of users, but the rate at which they increase will not be determined easily 
+* **The use of SQL and Azure**, as different people have different skill sets, and as an IT developer, I have more experience in SQL then Azure so there will be difficulty in ensuring the success of the cloud platform at the beginning 
+
+
+
 
 <!-- TODO: Provide a list of assumptions that are made in the design of the software.
 

@@ -56,19 +56,39 @@ Assumptions include:
 ### Constraints
 
 * **Standards**
-   * must comply with Microsoft Azure and SQLAlchemy guidelines as this ensures that the bank management system adheres to the best cloud computing and database platforms.
-Schedule: it is planned that the entire project should be completed by October 13th, 2024, with the following short-term deadlines to ensure efficiency of each step according to the software development lifecycle
-Design → 25/9/2024
-Development → 7/10/2024
-Testing → 7/10/2024
-Deployment → 9/10/2024
-Maintenance 12/10/2024
-Budget: the plan is to use the free plans available for Azure, SQL, Python and any other softwares required, therefore the aim is to spend zero euros
-Preferred Software Programming Language: the preferred programming language is going to be Python for all the backend development of the software (primarily Flask) and using Azure as the cloud platform. Javascript will be used to aid in the frontend development of the management system
-Required Development Tools: Visual Studio Code is going to be the main tool where all the programming and development is going to be carried out, and once the work is complete, it is going to be merged into the main branch on GitHub.
-Handling of Security Requirements: this will be done by adding a security feature (such as encryption, an extra login code or multi-factor authentication) to ensure that the user’s credentials and confidential information is kept safe, especially since this is a bank management software
-Potential Risks: the biggest risk one could face is the integration between Azure and any other programs that will be used, as compatibility issues may arise between them, which will add an extra time cost to the project
-Policy and regulation: while developing the software and interacting with databases that consist of such personal data, one must comply with EU policies and regulations that relate to storing and dealing with banking issues, and ensure that the users’ privacies are protected at all costs.
+   * Must comply with Microsoft Azure and SQLAlchemy guidelines as this ensures that the bank management system adheres to the best cloud computing and database platforms.
+
+* **Schedule** 
+   * It is planned that the entire project should be completed by October 13th, 2024, with the following short-term deadlines to ensure efficiency of each step according to the software development lifecycle:
+
+      Design → 25/9/2024
+
+      Development → 7/10/2024
+
+      Testing → 7/10/2024
+
+      Deployment → 9/10/2024
+
+      Maintenance 12/10/2024
+
+* **Budget**
+   * The plan is to use the free plans available for Azure, SQL, Python and any other softwares required, therefore the aim is to spend zero euros
+
+* **Preferred Software Programming Language**
+  * The preferred programming language is going to be Python for all the backend development of the software (primarily Flask) and using Azure as the cloud platform. Javascript will be used to aid in the frontend development of the management system
+
+* **Required Development Tools** 
+  * Visual Studio Code is going to be the main tool where all the programming and development is going to be carried out, and once the work is complete, it is going to be merged into the main branch on GitHub.
+
+* **Handling of Security Requirements**
+  * This will be done by adding a security feature (such as encryption, an extra login code or multi-factor authentication) to ensure that the user’s credentials and confidential information is kept safe, especially since this is a bank management software
+
+
+* **Potential Risks** 
+  * The biggest risk one could face is the integration between Azure and any other programs that will be used, as compatibility issues may arise between them, which will add an extra time cost to the project
+
+* **Policy and regulation** 
+  * While developing the software and interacting with databases that consist of such personal data, one must comply with EU policies and regulations that relate to storing and dealing with banking issues, and ensure that the users’ privacies are protected at all costs.
 
 
 <!-- TODO: Provide a list of constraints that are imposed on the design of the software.

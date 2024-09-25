@@ -2,6 +2,16 @@
 
 ### General System Description
 
+IE Bank Corp has initially developed a bank account management system, but it requires extra  development to help enhance its functionality and features. They are planning to update their software in order to improve its functionality and features, this is done through the addition of the country feature when filling in the bank account data and to be able to submit this data when filling in information regarding the account. The addition of the country feature also results in a more detailed record-keeping system. Furthermore, the software is going to be more user-friendly and easier to navigate by the addition of a homepage that includes all their data that is present in the bank management system. 
+
+The most important features and capabilities of this bank system and its enhancements:
+* A homepage that includes all the user’s information when they enter the root URL of the website
+* Consists of a database with all the information, and the interaction with the database to extract needed information 
+* Security features to ensure no one hacks or accesses someone else’s account
+
+The objective of this software is to be able to maintain a more detailed record of the users by adding the “country” features. Also, this software project will become more user-friendly with its user page. Another objective includes enhancing the system’s reliability through the addition of the new features.
+
+
 <!-- TODO: Provide a Product Description.
 
 - Describe why the software (or upgrade) is being developed,  

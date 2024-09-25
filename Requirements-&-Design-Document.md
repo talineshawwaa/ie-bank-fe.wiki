@@ -27,6 +27,7 @@ For some software types, certain sections are not applicable
 <!-- TODO: Describe the context where this software product will run. Does it require other software? Expected number of users? Any other context relevant for the document
  -->
 
+
 ### Assumptions
 
 <!-- TODO: Provide a list of assumptions that are made in the design of the software.

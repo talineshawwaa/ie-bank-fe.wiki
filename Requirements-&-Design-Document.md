@@ -24,6 +24,8 @@ For some software types, certain sections are not applicable
 
 ### System Context
 
+In order for the software to run successfully, we will need another external software to aid us with the backend of the bank management system. The software will run on Microsoft Azure, with the aid of Bicep, which provides a secure platform to store data, which will be integrated with an SQL database. As for the number of users, it will start with a minimal number of users (5-10 users) to ensure that the system functions correctly, and since we are using Azure, it can be scaled efficiently later on to accommodate 500-700 users. Furthermore, since we are dealing with a bank management system, having high security and reliability is crucial to ensure users' information are stored safely and securely. 
+
 <!-- TODO: Describe the context where this software product will run. Does it require other software? Expected number of users? Any other context relevant for the document
  -->
 

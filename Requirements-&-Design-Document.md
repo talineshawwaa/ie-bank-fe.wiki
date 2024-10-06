@@ -192,9 +192,10 @@ Reference links:
 
 Case and Sequence Diagram for New Registrations 
 
-![case1](https://github.com/user-attachments/assets/ad8db23e-d322-4b57-b01c-f154f61b83fd)
+![User Registration Use Case Diagram](https://github.com/user-attachments/assets/ad8db23e-d322-4b57-b01c-f154f61b83fd)
 
-![Sequence](https://github.com/user-attachments/assets/58208972-e860-4de7-be5e-7b2cedebff8e)
+![Login Sequence Diagram](https://github.com/user-attachments/assets/58208972-e860-4de7-be5e-7b2cedebff8e)
+
 
 | Use Case Name | Register User |
 | --- | --- |

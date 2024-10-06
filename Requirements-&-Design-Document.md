@@ -190,6 +190,12 @@ Reference links:
 
 <!-- TODO: Add at least 3 use case and sequence diagram/s and explain each use case. This sample table can be useful to qualify each use case.
 
+Case and Sequence Diagram for New Registrations 
+
+![case1](https://github.com/user-attachments/assets/ad8db23e-d322-4b57-b01c-f154f61b83fd)
+
+![Sequence](https://github.com/user-attachments/assets/58208972-e860-4de7-be5e-7b2cedebff8e)
+
 | Use Case Name | Register User |
 | --- | --- |
 | Summary | In order to get personalized or restricted information, place orders or do other specialized transactions a new user must register a username and password.

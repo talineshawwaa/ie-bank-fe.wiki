@@ -31,7 +31,7 @@ In order for the software to run successfully, we will need another external sof
 
 
 ### Assumptions
-* **Whether the users have access or sufficient access to the softwares **to access the bank management system (internet, digital devices)
+* **Whether the users have access or sufficient access to the softwares** to access the bank management system (internet, digital devices)
 * **Availability of Azure **might be affected, because sometimes it will be down for maintenance and this will affect the entire system, so it needs to be ensured that despite all of this, that the system will be available 24/7
 * **The rate at which the number of users increases**, due to the scalability of Azure, it will be able to accommodate the increase in number of users, but the rate at which they increase will not be determined easily 
 * The use of Azure (specifically bicep), SQL and all other coding languages requires a diverse range of skills, and **any weaknesses in them will result in setbacks throughout the project. **

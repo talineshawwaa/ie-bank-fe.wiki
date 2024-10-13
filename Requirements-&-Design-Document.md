@@ -58,7 +58,7 @@ Assumptions include:
   * The preferred programming languages are going to be Python for all the backend development of the software (primarily Flask and Python APIs) and using Azure as the cloud platform, which heavily relies on using Bicep. Javascript, Vue in specific, will be used to aid in the frontend development of the bank management system.
   * Visual Studio Code is going to be the main tool where all the programming and development is going to be carried out, and once the work is complete, it is going to be merged and deployed onto the main branch on GitHub. 
 * Deploying the development and UAT of the frontend, backend, and infrastructure onto Azure resource groups are going to be time consuming, and any potential errors or incorrect syntax might result in no deployment.
-  * While developing the software and interacting with databases that consist of such personal data, one must comply with EU policies and regulations that relate to storing and dealing with banking issues, and ensure that the users’ privacies are protected at all costs.
+* While developing the software and interacting with databases that consist of such personal data, one must comply with EU policies and regulations that relate to storing and dealing with banking issues, and ensure that the users’ privacies are protected at all costs.
 
 
 <!-- TODO: Provide a list of constraints that are imposed on the design of the software.

@@ -137,7 +137,7 @@ the software such as:
 12. **Make Deposits into Account**
 
 
-   The user is able to deposit or add funds into the account. The input values are the user’s account ID and amount they want to deposit, and then output is adding the deposit to the account and displaying a success message. The system ensures that a valid deposit amount is inputted (has to be positive) and the account is valid and will display an error message if the account does not exist or the deposit amount is invalid
+     The user is able to deposit or add funds into the account. The input values are the user’s account ID and amount they want to deposit, and then output is adding the deposit to the account and displaying a success message. The system ensures that a valid deposit amount is inputted (has to be positive) and the account is valid and will display an error message if the account does not exist or the deposit amount is invalid
 
 13. **Withdraw Funds from Account**
 

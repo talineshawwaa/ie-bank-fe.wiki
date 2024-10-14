@@ -342,7 +342,7 @@ Reference links:
 
 **Sequential Diagram 1: Create Account**
 
-![Create Account Sequence Diagram](https://drive.google.com/file/d/1vCYW5LtoQgCOTbnxb28TIAqPLPQpnuhO/view?usp=drive_link)
+![Create Account Sequence Diagram](https://github.com/talineshawwaa/ie-bank-fe/blob/main/images/Sequence1.png)
 
 
 

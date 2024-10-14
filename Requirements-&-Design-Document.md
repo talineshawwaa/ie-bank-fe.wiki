@@ -83,115 +83,62 @@ the software such as:
    
    The entry point of the IE bank account, this is done by rendering the file HomePage.vue on the screen, which allows the user to interact with the features on the screen and give access to the other features (accessing the accounts pages). The output is all the homepage content and button to access Accounts page. An error message will be displayed if the homepage screen could not be accessed
 
-
 2. **View Accounts page**
-The user will be taken to the Accounts page where they can view, edit, delete and add bank accounts through form submissions and interactions with an API from the backend.
-Inputs: The code in AppAccounts.vue will display all the current data which is retrieved from the database through API calls.
-Outputs: displays the list of all the accounts present in the database successfully 
-Validation: Ensuring that all the fields are filled correctly and the current field is valid
-Error handling: if an field is missing or is incorrect, display an error message
-Create a New Account
-The users can create a new account by filling in a form submission, that consists of their name, currency and country 
-Inputs: The user should fill in all the information in the form, name, currency and country, where the name and currency are fill in the blank and the country is a drop down menu
-Output: once the form is submitted, the newly created account is displayed on the Accounts page with a message describing the success of the account
-Validation: the system will ensure that all the fields are filled correctly with no missing values and no invalid inputs
-Error handling: if any errors are to incur, the system will display an error message to the user
-Check Country Support
-A dropdown menu is used in order to verify all the countries that are supported in the bank management system
-Input: in the submission form of creating an account or when editing an account, the user can select a country from up to 192 countries
-Output: the output is displaying the selected country as long as it is within the given list
-Validation: there will be no output if the country is not supported in the dropdown menu
-Error handling: an error message will appear if the user does not add a country from the menu
-Check currency Support
-The user can enter the currency they want to have their account in, and the system will only support currencies present in the documentation
-Input: when creating the account, the user will manually insert the currency they want their account in
-Output: is showing the inputted currency that is within the configuration of the bank management system
-Validation: if the currency is not supported by the bank system, an error will occur and will request from the user to input a different currency 
-Account Activity Status Display
-The users can view whether their account is active or not based on the display on the Accounts page.
-Inputs: When the user presses the “View Accounts” button the homepage
-Output: the system will display all the user’s information, including the active/inactive status of each account in the bank management system
-Validation: the system will ensure that the retrieved account status and that the associated account exists in the database
-Error handling: If the database fails in retrieving this data, an error message will appear
-Backend Communication with API
-The backend will facilitate the communication between the frontend and the API, when the user first accesses the accounts page, the backend will send a POST request the information from the API then return the success or error messages.
-Input: user request from the homepage to access the accounts will result in the backend sending a POST request to the API
-Output: The API will be return either a success or error message
-Validation: the system will ensure that the API request returns a valid response with minimal network issues
-Error handling: if the API sends an error, the backend will prompt the frontend to display an error message. 
-API Retrieval for all Existing Accounts 
-When accessing the Accounts webpage, the API will retrieve all the information already existing in the database by sending a GET request to check if the account exists
-Input: User requests to view all accounts
-Output: the API will display all the accounts in a JSON file in the backend
-Validation: the system will ensure that the account exists
-Error handling: if the account does not exist, the system will display an error message or return an empty JSON section
-Updating an Account
-To update any information using the edit button, which sends a PUT  request to the backend 
-Input: updated account information from teh user
-Output: the new updated account information
-Validation: make sure the account exists and ensures that all the edist made are valid
-Error handling: if any errors were incurred or invalid changes were made, an error message will be displayed
-Deleting an Account
-To delete the information, once the user presses the delete button, the backend API will send a DELETE request and then delete the account
-Input: the user presses the delete button on the homepage
-Output: displaying a message that the account has been deleted successfully 
-Validation: ensures that the account requested to be deleted exists before deleting it
-Error handling: if the account does not exist or cannot be deleted, an error message will be displayed
-Display Transactions History
-The system will allow users to display all of the transactions unique to their account and account ID and shows all of them from the last 30 days
-Input: the user selects their account to check transactions
-Output: display of the transaction history of the account 
-Validation: the system will ensure that the account exists 
-Error handling: if there were any errors in retrieving the data from the database, an error message 
-Make Deposits into Account
-The user is able to deposit or add funds into the account
-Input: the user’s account ID and amount they want to deposit 
-Output: adding the deposit to the account and displaying a success message
-Validation: ensure that a valid deposit amount is inputted (has to be positive) and the account is valid
-Error handling: will display an error message if the account does not exist or the deposit amount is invalid
-Withdraw Funds from Account
-The user is able to withdraw funds from their account
-Input: the amount of funds that they want to withdraw
-Output: the amount that they withdrew and the new account balance
-Validation: ensures that a valid and positive amount are withdrawn from the account, and does not exceed the amount that is currently available in the account and that the account itself is valid
-Error handling: will display an error message if the account does not exist or the withdraw amount is invalid
-Transfer Funds between Accounts
-Transferring funds between accounts, such that the specified amount is deducted from the sender’s account and added to the receiver’s account
-Input: the amount of funds that will be transferred from one account to another, and the account IDs of the sender and receiver 
-Output: confirmation that the transfer is a success or if it is a failure, and changes in the account amount for both users
-Validation: ensure that the sender does not transfer amounts more than is available in their account and that both accounts exist
-Error handling: sending a message if their is invalidity in the transferred funds or the accounts associated with the transfer
-Search for an Account
-The ability to look for an account based on specified information, whether account ID, name, country or currency
-Input: the user inputs the specific field that want to conduct a search for
-Output: the database searches for what the user wants, and displays the search results on the screen or return that no account has been found
-Validation: makes sure that the input fields are valid and they do exist in they database
-Error handling: provide an error message if there is incorrect input 
-Retrieve Account by ID
-To retrieve all account details using the account ID
-Input: the user enters the account ID they want to fetch and want the information from
-Output: the database searches for the account ID, fetches its information and displays the account details
-Validation: make sure that the account ID entered exists in the database
-Error handling: provides an error message if teh account ID does not exist or an incorrect sequence or length was inputted by the user
-Sorting and Filtering
-Allows the users to sort and filter their accounts based on different criteria, such as currency, status, country an balance 
-Input: the user selects whether they want to filter or sort, and choose the criteria for their respective choice
-Output: depending on the user input, the database either performs the actions to sort the data within the account in a specific way (by date, by name, by kind) or filter it to show specific factors (currency, status)
-Validation: ensures that the criteria chosen for filtering and sorting is valid  
-Error handling: any invalidities inputted will result in displaying an error message
-Timeout for the Session
-If the user has not used the account for more than 5 minutes, the system will enter a timeout session, where they have to reenter the management account again to access the information
-Input: inactivity of the user for 5 minutes 
-Output: redirects the user to the homepage so they can sign in again into the account pages 
-Validation: ensures that the user is logged out completely 
- View Account Statements
-Input: the user should select a date range and account ID for which they wish to view the statements for
-Output: The system retrieves and displays the detailed account statement, including deposits, withdrawals, transfers, and balances for the selected period.
-Validation: Ensures that the selected date range is valid, and that the account exists in the system.
-Error handling: If there are no transactions for the selected date range or if the account does not exist, the system displays an error message.
+   The user will be taken to the Accounts page where they can view, edit, delete and add bank accounts through form submissions and interactions with an API from the backend. The input will be the code in AppAccounts.vue that will display all the current data which is retrieved from the database through API calls, and will then display the list of all the accounts present in the database successfully. Validity will be ensured by checking that all the fields are filled correctly and the current field is valid, ad if any field is missing or is incorrect, it will display an error message
 
+3. **Create a New Account**
+   The users can create a new account by filling in a form submission, that consists of their name, currency and country. The user should fill in all the information in the form, name, currency and country, where the name and currency are fill in the blank and the country is a drop down menu. Once the form is submitted, the newly created account is displayed on the Accounts page with a message describing the success of the account. The system will ensure that all the fields are filled correctly with no missing values and no invalid inputs and if any errors are to incur, the system will display an error message to the user
 
+4. **Check Country Support**
+   A dropdown menu is used in order to verify all the countries that are supported in the bank management system. In the submission form of creating an account or when editing an account, the user can select a country from up to 192 countries. The output is displaying the selected country as long as it is within the given list. There will be no output if the country is not supported in the dropdown menu and an error message will appear if the user does not add a country from the menu
 
+5. **Check currency Support**
+   The user can enter the currency they want to have their account in, and the system will only support currencies present in the documentation. When creating the account, the user will manually insert the currency they want their account in and then it will the inputted currency that is within the configuration of the bank management system. If the currency is not supported by the bank system, an error will occur and will request from the user to input a different currency 
+
+6. **Account Activity Status Display**
+   The users can view whether their account is active or not based on the display on the Accounts page. When the user presses the “View Accounts” button the homepage, the system will display all the user’s information, including the active/inactive status of each account in the bank management system. The system will ensure that the retrieved account status and that the associated account exists in the database. If the database fails in retrieving this data, an error message will appear
+
+7. **Backend Communication with API**
+   The backend will facilitate the communication between the frontend and the API, when the user first accesses the accounts page, the backend will send a POST request the information from the API then return the success or error messages. The user request from the homepage to access the accounts will result in the backend sending a POST request to the API. The API will then return either a success or error message, as the system will ensure that the API request returns a valid response with minimal network issues
+
+8. **API Retrieval for all Existing Accounts** 
+  When accessing the Accounts webpage, the API will retrieve all the information already existing in the database by sending a GET request to check if the account exists. The user requests to view all accounts and then the API will display all the accounts in a JSON file in the backend, and the system will ensure that the account exists. If the account does not exist, the system will display an error message or return an empty JSON section
+
+9. **Updating an Account**
+   To update any information using the edit button, which sends a PUT  request to the backend. The input will be updated account information from the user and consequently the new updated account information will be displayed on the webpage. The system will make sure that the account exists and ensures that all the edits made are valid and if any errors were incurred or invalid changes were made, an error message will be displayed
+
+10. **Deleting an Account**
+    To delete the information, once the user presses the delete button, the backend API will send a DELETE request and then delete the account. The user presses the delete button on the homepage. The output is displaying a message that the account has been deleted successfully. The system ensures that the account requested to be deleted exists before deleting it are valid, and if the account does not exist or cannot be deleted or is invalid, an error message will be displayed
+
+11. **Display Transactions History**
+    The system will allow users to display all of the transactions unique to their account and account ID and shows all of them from the last 30 days. The user selects their account to check transactions and the system displays the transaction history of the account. The system will ensure that the account exists and is valid, and if there were any errors in retrieving the data from the database, an error message will appear
+
+12. **Make Deposits into Account**
+   The user is able to deposit or add funds into the account. The input values are the user’s account ID and amount they want to deposit, and then output is adding the deposit to the account and displaying a success message. The system ensures that a valid deposit amount is inputted (has to be positive) and the account is valid and will display an error message if the account does not exist or the deposit amount is invalid
+
+13. **Withdraw Funds from Account**
+  The user is able to withdraw funds from their account, where they input the amount of funds that they want to withdraw and then output the amount that they withdrew and the new account balance. The system ensures that a valid and positive amount are withdrawn from the account, and does not exceed the amount that is currently available in the account and that the account itself is valid, otherwise it will display an error message if the account does not exist or the withdraw amount is invalid
+
+14. **Transfer Funds between Accounts**
+   Transferring funds between accounts, such that the specified amount is deducted from the sender’s account and added to the receiver’s account. The amount of funds that will be transferred from one account to another and the account IDs of the sender and receiver will be the input, and the output will be the confirmation that the transfer is a success or if it is a failure, and changes in the account amount for both users. The system ensures that the sender does not transfer amounts more than is available in their account and that both accounts exist, otherwise it will send a message if their is invalidity in the transferred funds or the accounts associated with the transfer
+
+15. **Search for an Account**
+   The ability to look for an account based on specified information, whether account ID, name, country or currency. The user inputs the specific field that want to conduct a search for and then the database searches for what the user wants, and displays the search results on the screen or return that no account has been found. The system makes sure that the input fields are valid and they do exist in they database, and will provide an error message if there is incorrect input 
+
+16. **Retrieve Account by ID**
+   To retrieve all account details using the account ID, the user enters the account ID they want to fetch and want the information from and then the database searches for the account ID, fetches its information and displays the account details. The system makes sure that the account ID entered exists in the database and provides an error message if the account ID does not exist or an incorrect sequence or length was inputted by the user
+
+17. **Sorting and Filtering**
+  Allows the users to sort and filter their accounts based on different criteria, such as currency, status, country an balance. The user selects whether they want to filter or sort, and choose the criteria for their respective choice and depending on the user input, the database either performs the actions to sort the data within the account in a specific way (by date, by name, by kind) or filter it to show specific factors (currency, status). The system ensures that the criteria chosen for filtering and sorting is valid and any invalidities inputted will result in displaying an error message
+
+18. **Timeout for the Session**
+   If the user has not used the account for more than 5 minutes, the system will enter a timeout session, where they have to reenter the management account again to access the information. If the system detects inactivity from the user for at least 5 minutes, it will redirect the user to the homepage so they can sign in again into the account pages 
+
+19. **View Account Statements**
+   The user should select a date range and account ID for which they wish to view the statements for. The system retrieves and displays the detailed account statement, including deposits, withdrawals, transfers, and balances for the selected period. The system ensures that the selected date range is valid, and that the account exists in the system. If there are no transactions for the selected date range or if the account does not exist, the system displays an error message.
+
+20. **Account Balance Inquiry**
+  The user can request to check the balance of their account, or how much funds are currently in their request. The input will be the user requesting to access their balance, and then the database will render this request and gather this information and display the information for the user. The system will ensure that the account ID that is entered is valid or in the system, and will send an error message otherwise saying the account cannot be found.
 
 
 <!-- TODO: describe 20 functional requirements. These requirements should describe high-level business functions performed by the system. Each requirement should be uniquely numbered and identified for traceability.  
@@ -206,6 +153,12 @@ Error handling: If there are no transactions for the selected date range or if t
 ### Non-functional requirements
 
 #### Security
+1. Communication between the frontend, backend and database must be secured using HTTPS across both environments, Development and UAT. This ensures that all the data that is transmitted over the network is protected from unauthorized access and is encrypted and secure access to both environments
+2. The management system will store the credentials securely and will provide them to the respective environments, Development and UAT, through the use of environment variables. The passwords are marked as secure in the Bicep files to prevent unauthorized access during deployment 
+3. The use of role-based access control such as only authorized personnel can confirm actions such as creating, updating or deleting bank accounts. Access permissions must be assigned for both UAT and Development environments
+4. The management system will use Azure PostgreSQL database firewall rules to prevent unauthorized IP addresses and services access, so that no one can access the database from an external network
+5. Sensitive data, such as the users password and bank account information, should be stored in Azure Key Vault, which will keep it secure and safe.
+
 
 <!-- TODO: describe 5 non functional requirements for application system security controls applied for each environment;
 
@@ -215,6 +168,12 @@ Reference links:
 -->
 
 #### Availability and reliability
+1. As per Azure Services’ Service Level Agreements (SLA), the system will maintain availability of 99.9% in both the Development and UAT environments, which ensures that the application is available to the users almost at all times
+2. The windows for maintenance and system updates will be scheduled during off-peak hours, between 00:00 and 04:00, this will minimize disruption and ensure that users will not be influenced from the downtime
+3. The management system will use Azure PostgreSQL flexible servers which have built-in high availability features that ensure when a failure happens, there is a standby server ready for automatic failover, to ensure that there are minimal times where the system is not available. It will take the standby features 15 minutes before they fully come into effect.
+4. Azure ensures that the product is available globally, and that the application and database services are available in multiple regions, in my case, the services are deployed in the North Europe region.
+5. Regular stress tests should be carried out on the software, especially as the database and services start to expand in size, to ensure that the system maintains high reliability by testing its ability to handle high loads and user traffic efficiently.
+
 
 <!-- TODO: describe 5 non functional requirements for system availability, which is the time when the application must be available for use and times that are most acceptable for maintenance; and for system reliability, which is the probability that the system will operate without failure over a specified time period. Reliability aims to minimize system failures and downtime, while availability aims to maximize operational time.
 
@@ -229,6 +188,11 @@ Reference links:
 -->
 
 #### Recoverability
+1. The system will automatically perform daily backups of the SQL database, and it will retain the backups for a minimum of 7 days, so that in the case of system failure, the database is restored to the most recent backup with minimal loss of data.
+2. The system will implement a disaster recovery plan for Azure App Services, ensuring that if the primary region experiences any failures, the services can be restored from a secondary region within 2 hours.
+3. The system will also implement a point-in-time recover (PITR) for the PostgreSQL database, such that if any data losses occur, the system can be restored to any specific point in within the retention period, which would be every 14 days
+4. The system will define a Recovery Time Objective of 1 hour, meaning that if any system failures occur, it would take 1 hour for the system to be restored to its last saved operational state, and an RTO will ensure that this will be done smoothly
+5. Implementing monitoring systems that monitor performance, detect any issues or failure, and then consequently send alerts to the support team to resolve them, ensuring a 10-minute response time
 
 <!-- TODO: describe 5 non functional requirements for system recoverability, which is the ability to restore the system to a specified operational level after a disaster or other failure. Recoverability aims to minimize the time and data lost during a system failure.
 
@@ -239,6 +203,11 @@ Reference links:
 -->
 
 #### Business Continuity
+1. The system will automatically failover to a pre-configured backup infrastructure, meaning that copies of the Azure infrastructure and PostgreSQL are stored in a secondary region so that if failures occur in the primary region, it can fall back to copies stored in other regions
+2. The system should employ real time data replication between the primary region and all other secondary regions, since unexpected failures or errors can happen at any time, so it ensures that no data loss is carried on in case of disasters. 
+3. IE Bank Corp should conduct disaster recovery and test drills twice a year (or every 6 months) to ensure the business continuity plan is effective and all the plans set in action are ready to work in case of disaster 
+4. The system will have a high availability architecture implemented which ensures business continuity as it ensures that the essential software, which is the bank management system, will continue to operate uninterrupted in the case of any failures
+5. The system will implement a Recovery Time Objective of 1 hour, which is the time frame in which all the critical functions must be restored and operational after a disaster event occurs.
 
 <!-- TODO: describe 5 non functional requirements for business continuity, which is the ability of an organization to maintain essential functions during, as well as after, a disaster has occurred. Business continuity aims to minimize the impact of a disaster on the organization.
 
@@ -247,6 +216,16 @@ Reference links:
 -->
 
 #### Cost management
+1. The system will use PostgreSQL’s database, which is more cost effective in comparison with Azure’s Business Crtifical database tier, as it provides all its services for a range between 110-140 euros for 10 GB of storage in Spain, which is suitable for the bank management system as it has a medium to high workload. This ensures that the system uses the most cost effective option and it will prevent the company from overspending on database storage. For example, despite its storage effectiveness and its ability to ensure that there are multiple replicas stored separately, Azure’s Business Critical database tier will be more resilient but less cost efficient as it will cost approximately 800 euros per month for 10 GB of storage in Spain, which is about 5 times more than the cost of PostgreSQL.
+2. It is essential that this system leverages auto-scaling so that it ensure that there isn’t any over-provisioning of resources, which will ultimately reduce costs during periods of lower demand
+3. The system will implement a cost alert and budgeting tools using Azure’s cost management features, that notifies us of any unexpected spending spikes (such as excessive unexpected deployments of the software on to Azure)
+4. We can consider batching API requests or adjusting polling intervals to minimize the number of API calls, which will reduce the costs. This is because even though Azure’s Application Insights provides up to 1000 free API calls, and charges 0.009 euros for each additional request, but in the case of the bank management system, there is an expected of 7000 daily API calls, which increases the daily costs of 0.06 euros, so implementing batching will reduce daily costs
+5. The team can implement right-sizing of company resources, such that we will assess the utilization of company resources every two weeks and adjust them to match the actual usage of such resources, this includes CPU, memory and database storages.
+
+Sides notes:
+Overall Estimated Cost Per Day →  4.6 euros
+Overall Estimated Cost Per Month:  138 euros
+
 
 <!-- TODO: describe 5 non functional requirements for cost management, which is the process of planning and controlling the budget of a project or business. Cost management aims to minimize the cost of the project or business.
 
@@ -257,6 +236,13 @@ Reference links:
 -->
 
 #### System maintenance and support
+1. The system will utilize Azure Monitor which provides real-time monitoring of the application performance, infrastructure health and will present all the usage metrics. If any issues arise within the system, alerts will be sent to notify the support team, which will allow instant and proactive solutions before they affect the users, with an aim of attending to the issue within a maximum of 10 minutes
+2. To provide continuous user support, an online help desk that is available 24/7 or a support ticketing system, which allows the users to report any issues incurred, request further assistance when using the management system and even track the status of their requests or questions. The ticketing system will have a maximum waiting time of 1 day (24 hours)
+3. The system will use the Log Analytics in the Azure Monitor to collect, analyze and query logs from the applications, its infrastructure and security events. This will allow the support team to identify any performance issues and address them as soon as possible, which will minimize the downtime it will take for system maintenance in such instances.
+4. The support team should have a disaster and recovery plan set in place, such as if any failures or disasters are incurred, this plan shuold outline how the services are to be stored and ensures data integrity maintenance.
+5. To keep up with system maintenance, regular software updates will be deployed to ensure that any security issues are resolved and performance improvements are done so that the user’s experience is not disrupted. Such updates should be done weekly, preferably on Sundays from 00:00 - 04:00, as it will provide minimal disruptions to the users. 
+
+
 
 <!-- TODO: describe 5 non functional requirements for system maintenance and support, which is the process of maintaining and supporting the system for end users in production. System maintenance and support aims to minimize the time and effort required to maintain and support the system.
 

@@ -262,8 +262,12 @@ Reference links:
 5. The team can implement right-sizing of company resources, such that we will assess the utilization of company resources every two weeks and adjust them to match the actual usage of such resources, this includes CPU, memory and database storages.
 
 Sides notes:
+
+
 Overall Estimated Cost Per Day →  4.6 euros
-Overall Estimated Cost Per Month:  138 euros
+
+
+Overall Estimated Cost Per Month → 138 euros
 
 
 <!-- TODO: describe 5 non functional requirements for cost management, which is the process of planning and controlling the budget of a project or business. Cost management aims to minimize the cost of the project or business.

@@ -328,18 +328,21 @@ Reference links:
 
 ### Use Case and Sequential model
 
-**Case 1: Register User**
+**Case 1: Create Account**
+
+| **Use Case Name**       | Create Account |
+|-------------------------|----------------|
+| **Summary**             | Creating a new account allows a user to add an account to the bank management system by filling out a form with required fields. |
+| **Basic Flow**          | 1. User navigates to the "Create Account" page. <br> 2. System requests user input for account details (e.g., name, currency, country). <br> 3. User enters account information into the form. <br> 4. System validates the input to ensure all required fields are filled and correct. <br> 5. System creates the new account in the database. <br> 6. System displays a confirmation message showing that the account was successfully created. |
+| **Alternative Flows**   | Step 4: If required fields are missing or invalid, the system displays an error message and the user must correct the form inputs before resubmitting. |
+| **Extension Points**    | None |
+| **Preconditions**       | User must be logged in. |
+| **Postconditions**      | The account is successfully created and stored in the database, and it becomes accessible through the Accounts page. |
+| **Business Rules**      | The system must ensure that account names are unique for each user. <br> Supported countries and currencies must be selected from predefined lists. |
+
+Sequential Diagram 1: Create Account
 
 
-| **Use Case Name**       | Register User |
-|-------------------------|---------------|
-| **Summary**             | Registering an account is carried out when a user registers to the bank management system by providing a username and password so they can gain access to their account. |
-| **Basic Flow**          | 1. User selects the registration button. <br>2. System asks the user for their username and password. <br>3. User enters the information. <br>4. System makes sure the username is unique and there are no duplicates. <br>5. System requests name, street, city, country, ZIP code, phone number, and email. <br>6. User enters this information. <br>7. System determines the user's location and access level and stores all user information. <br>8. System executes use case Register Preferences. <br>9. System starts a login session and displays the homepage. |
-| **Alternative Flows**   | Step 4: If the username duplicates an existing username the system displays a message and the use case goes back to step 2. <br>Step 5: If the user does not enter a required field, a message is displayed and the use case repeats step 4. |
-| **Extension Points**    | Register Preferences |
-| **Preconditions**       | None |
-| **Postconditions**      | The user can now obtain data and perform functions according to their registered access level. |
-| **Business Rules**      | A registered user's location is the SBE location nearest his zip code. <br> - 0: A user can access only data classification 0 <br> - 1: The user can access data classification <= 1 <br> - 2: The user can access data classification <= 2 <br> The default access level is 0. |
 
 
 <!-- TODO: Add at least 3 use case and sequence diagram/s and explain each use case. This sample table can be useful to qualify each use case.

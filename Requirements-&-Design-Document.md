@@ -80,7 +80,7 @@ the software such as:
 ### Functional requirements
 
 1. Displaying the Homepage
-> The entry point of the IE bank account, this is done by rendering the file HomePage.vue on the screen, which allows the user to interact with the features on the screen and give access to the other features (accessing the accounts pages).
+   The entry point of the IE bank account, this is done by rendering the file HomePage.vue on the screen, which allows the user to interact with the features on the screen and give access to the other features (accessing the accounts pages).
 Inputs: None, as it just a display
 Output: Homepage content and button to access Accounts page 
 Validation: None

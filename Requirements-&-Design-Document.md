@@ -79,13 +79,12 @@ the software such as:
 ## Software Requirements
 ### Functional requirements
 
-1. Displaying the Homepage
-   The entry point of the IE bank account, this is done by rendering the file HomePage.vue on the screen, which allows the user to interact with the features on the screen and give access to the other features (accessing the accounts pages).
-Inputs: None, as it just a display
-Output: Homepage content and button to access Accounts page 
-Validation: None
-Error Handling: will display an error message if the homepage screen could not be accessed
-View Accounts page
+1. **Displaying the Homepage**
+   
+The entry point of the IE bank account, this is done by rendering the file HomePage.vue on the screen, which allows the user to interact with the features on the screen and give access to the other features (accessing the accounts pages). The output is all the homepage content and button to access Accounts page. An error message will be displayed if the homepage screen could not be accessed
+
+
+2. **View Accounts page**
 The user will be taken to the Accounts page where they can view, edit, delete and add bank accounts through form submissions and interactions with an API from the backend.
 Inputs: The code in AppAccounts.vue will display all the current data which is retrieved from the database through API calls.
 Outputs: displays the list of all the accounts present in the database successfully 

@@ -328,8 +328,6 @@ Reference links:
 
 ### Use Case and Sequential model
 
-<!-- TODO: Add at least 3 use case and sequence diagram/s and explain each use case. This sample table can be useful to qualify each use case.
-
 **Case 1: Register User**
 
 
@@ -344,7 +342,7 @@ Reference links:
 | **Business Rules**      | A registered user's location is the SBE location nearest his zip code. <br> - 0: A user can access only data classification 0 <br> - 1: The user can access data classification <= 1 <br> - 2: The user can access data classification <= 2 <br> The default access level is 0. |
 
 
-
+<!-- TODO: Add at least 3 use case and sequence diagram/s and explain each use case. This sample table can be useful to qualify each use case.
 
 
 | Use Case Name | Register User |

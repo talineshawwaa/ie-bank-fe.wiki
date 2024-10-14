@@ -81,7 +81,8 @@ the software such as:
 
 1. **Displaying the Homepage**
    
-   The entry point of the IE bank account, this is done by rendering the file HomePage.vue on the screen, which allows the user to interact with the features on the screen and give access to the other features (accessing the accounts pages). The output is all the homepage content and button to access Accounts page. An error message will be displayed if the homepage screen could not be accessed
+   
+The entry point of the IE bank account, this is done by rendering the file HomePage.vue on the screen, which allows the user to interact with the features on the screen and give access to the other features (accessing the accounts pages). The output is all the homepage content and button to access Accounts page. An error message will be displayed if the homepage screen could not be accessed
 
 2. **View Accounts page**
    The user will be taken to the Accounts page where they can view, edit, delete and add bank accounts through form submissions and interactions with an API from the backend. The input will be the code in AppAccounts.vue that will display all the current data which is retrieved from the database through API calls, and will then display the list of all the accounts present in the database successfully. Validity will be ensured by checking that all the fields are filled correctly and the current field is valid, ad if any field is missing or is incorrect, it will display an error message

@@ -340,7 +340,10 @@ Reference links:
 | **Postconditions**      | The account is successfully created and stored in the database, and it becomes accessible through the Accounts page. |
 | **Business Rules**      | The system must ensure that account names are unique for each user. <br> Supported countries and currencies must be selected from predefined lists. |
 
-Sequential Diagram 1: Create Account
+**Sequential Diagram 1: Create Account**
+
+![Create Account Sequence Diagram](https://drive.google.com/file/d/1vCYW5LtoQgCOTbnxb28TIAqPLPQpnuhO/view?usp=drive_link)
+
 
 
 

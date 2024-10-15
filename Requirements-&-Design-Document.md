@@ -340,12 +340,42 @@ Reference links:
 | **Postconditions**      | The account is successfully created and stored in the database, and it becomes accessible through the Accounts page. |
 | **Business Rules**      | The system must ensure that account names are unique for each user. <br> Supported countries and currencies must be selected from predefined lists. |
 
-**Sequential Diagram 1: Create Account**
+
+**Sequential Diagram 1**
 
 ![Create Account Sequence Diagram](https://github.com/talineshawwaa/ie-bank-fe/blob/main/images/Sequence1.png)
 
 
+**Case 2: Updating Account**
 
+| **Use Case Name**       | Edit Account |
+|-------------------------|--------------|
+| **Summary**             | Allowing the user to edit account information, such as their name, the currency chosen, or the country chosen. |
+| **Basic Flow**          | 1. User navigates to the edit button displayed on the Accounts page. <br> 2. System displays the account information in an editable form. <br> 3. User updates the field they want. <br> 4. User submits changes. <br> 5. System validates the updated information. <br> 6. System saves the changes and displays the changes alongside the new changes made to the account. |
+| **Alternative Flows**   | Step 4: If any of the fields are missing or filled incorrectly, the system will display an error message and the user must correct such input before submitting. |
+| **Extension Points**    | None |
+| **Preconditions**       | The user must be logged in and the account they are editing must exist. |
+| **Postconditions**      | The user’s changes are successfully added to the system’s database and will be displayed on the Accounts page. |
+| **Business Rules**      | The user must ensure all the fields are complete. |
+
+
+**Sequential Diagram 2**
+
+
+**Case 3: Deleting Account**
+
+| **Use Case Name**       | Delete Account |
+|-------------------------|----------------|
+| **Summary**             | Allowing the user to delete one of their accounts from the management system. |
+| **Basic Flow**          | 1. User navigates to the delete button displayed on the Accounts page. <br> 2. System displays a confirmation prompt asking if the user is sure they want to delete the account. <br> 3. User confirms deletion. <br> 4. System validates the account exists. <br> 5. System deletes the account. <br> 6. System saves changes and displays a success message on the screen. |
+| **Alternative Flows**   | Step 4: If the account does not exist or cannot be deleted, the system will display an error message and the user must correct such input before submitting. |
+| **Extension Points**    | None |
+| **Preconditions**       | The user must be logged in, and the account they are deleting must exist. |
+| **Postconditions**      | The user’s changes are successfully added to the system’s database and will no longer be displayed on the Accounts page. |
+| **Business Rules**      | The user must ensure that only existing accounts are deleted. |
+
+
+**Sequential Diagram 3**
 
 
 <!-- TODO: Add at least 3 use case and sequence diagram/s and explain each use case. This sample table can be useful to qualify each use case.

@@ -413,6 +413,10 @@ Reference links:
 
 ### Infrastructure Architecture design
 
+![Create Account Sequence Diagram](https://github.com/talineshawwaa/ie-bank-fe/blob/main/images/InfraDesign.png)
+
+
+
 <!-- TODO: Draw a diagram that depicts the infrastructure architecture design of the system for each environment. Below, provide a description of all the necessary components, include a description of the configuration that will be enabled for each infrastructure component.
 
 Reference links:
@@ -425,6 +429,13 @@ Reference links:
 -->
 
 ### GUI mockups
+
+![Create Account Sequence Diagram](https://github.com/talineshawwaa/ie-bank-fe/blob/main/images/mockup1.png)
+
+
+![Create Account Sequence Diagram](https://github.com/talineshawwaa/ie-bank-fe/blob/main/images/mockup2.png)
+
+
 <!-- TODO: Provide sketches of how the User Interface would be structured, along with any styling details(fonts, color palette, etc).
 
 There should be a mockup for every different view in the application

@@ -398,48 +398,6 @@ Reference links:
 
 ### Entity relationship diagram
 
-erDiagram
-  USER ||--o{ ACCOUNT : "has"
-  ACCOUNT ||--o{ TRANSACTION : "includes"
-  ACCOUNT }o--|| CURRENCY : "uses"
-  ACCOUNT }o--|| COUNTRY : "belongs to"
-
-  USER {
-    int user_id
-    string name
-    string email
-    string phone
-    string password
-    date registration_date
-  }
-  
-  ACCOUNT {
-    int account_id
-    string account_name
-    string account_type
-    float balance
-    string currency
-    string status
-    date created_date
-  }
-
-  TRANSACTION {
-    int transaction_id
-    float amount
-    date transaction_date
-    string transaction_type
-  }
-
-  CURRENCY {
-    string currency_code
-    string currency_name
-    float exchange_rate
-  }
-
-  COUNTRY {
-    string country_code
-    string country_name
-  }
 
 
 <!-- TODO: Add an entity relationship diagram that represents the data model of the system. -->

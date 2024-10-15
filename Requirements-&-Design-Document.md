@@ -478,15 +478,11 @@ Testing is an integral part of the process and it ensures the functionalities of
 
 I performed two types of unit test:
 * **Creating an account**
-  This is where a new account is added and is tested to ensure that every unit of code is implemented correctly, and checks that the name, account_number, balance, currency, status, and country are defined correctly. Below is the implementation of this test: 
-
-```python def test_create_account(): """ GIVEN an Account model WHEN a new Account is created THEN check the name, account_number, balance, currency, status, country, and created_at fields are defined correctly """ account = Account('John Doe', '€', 'Spain') assert account.name == 'John Doe' assert account.currency == '€' assert account.account_number != None assert account.balance == 0.0 assert account.status == 'Active' assert account.country == 'Spain' ```
+  This is where a new account is added and is tested to ensure that every unit of code is implemented correctly, and checks that the name, account_number, balance, currency, status, and country are defined correctly. 
 
 
 * **Ensure that the activity status is set to its default value**
-  Given an Account model, when a new Account is created we have to check to make sure that the the status is defaulted to 'Active', and its implementation can be seen below:
-
-```python def test_default_status(): """ GIVEN an Account model WHEN a new Account is created THEN check the status is defaulted to 'Active' """ account = Account('Jane Doe', '€', 'Germany') assert account.status == 'Active' ```
+  Given an Account model, when a new Account is created we have to check to make sure that the the status is defaulted to 'Active'.
 
 When conducting the unit tests, it can be seen that both tests passed successfully, showing us that both units of code ran successfully and behave correctly when any information is given to them
 
@@ -498,32 +494,14 @@ I performed the following functional tests
 * **test_get_accounts()**
   This is for retrieving an account, such that when when the '/accounts' page is requested (GET), we check the response is valid
 
-  ```python def test_get_accounts(testing_client): """ GIVEN a Flask application WHEN the '/accounts' page is requested (GET) THEN check the response is valid """ response = testing_client.get('/accounts') assert response.status_code == 200 ```
-
 * **test_dummy_wrong_path()**
   When a wrong path is selected, a GET request is sent to the backend and then we check if the response is valid
 
-  ```python def test_dummy_wrong_path(): """ GIVEN a Flask application WHEN the '/wrong_path' page is requested (GET) THEN check the response is valid """ with app.test_client() as client: response = client.get('/wrong_path') assert response.status_code == 404 ```
-  
 * **test_create_account(testing_client)**
   Tests the creation of a new account when the '/accounts' page is posted to (POST)  then check the response is valid and the account is created correctly
 
-  ```python def test_create_account(testing_client): """ GIVEN a Flask application WHEN the '/accounts' page is posted to (POST) THEN check the response is valid and the account is created correctly """ response = testing_client.post('/accounts', json={'name': 'John Doe', 'currency': '€', 'country': 'Spain'}) assert response.status_code == 200 data = response.get_json() assert data['name'] == 'John Doe' assert data['currency'] == '€' assert data['country'] == 'Spain' assert data['status'] == 'Active' ```
-
 * **test_update_account(testing_client)**
   This is related to editing the information on the account, when an account is updated (PUT) on '/accounts/<id>', we check that the response is valid and contains the updated data
-
-  ```python def test_update_account(testing_client): """ GIVEN a Flask application WHEN an account is updated (PUT) on '/accounts/<id>' THEN check the response is valid and contains the updated data """ # Create an account first response = testing_client.post('/accounts', json={'name': 'John Doe', 'currency': '€', 'country': 'Spain'}) data = response.get_json() account_id = data['id']
-
-# Update the account
-response = testing_client.put(f'/accounts/{account_id}', json={'name': 'John Smith'})
-assert response.status_code == 200
-updated_data = response.get_json()
-assert updated_data['name'] == 'John Smith'
-```
-
-
-
 
 * **test_delete_account(testing_client)**
   When an account is deleted (DELETE) on '/accounts/<id>', then check the account is successfully deleted

@@ -452,6 +452,16 @@ Describe the purpose of each environments and the components they are made of.
 
 ### Release strategy
 
+The release strategy was determined in such a way that ensures smooth, incremental deployment of both the code (frontend and backend) and infrastructure across all the environments, local, cloud and UAT environments. 
+
+In terms of the deployment, we had to deploy three sections, the frontend which allows the users to interact with the system, the backend (handles API requests) and the infrastructure which defines the cloud infrastructure in a Bicep file. For each environment, development and UAT, the frontend stored the database connections and names in .env.dev and .env.uat files. Once these files are ready, all the changes were pushed onto a branch on GitHub, and deployment started from infrastructure to ensure all the for the cloud are available, then we deployed the backend and frontend. The infrastructure consists of the environment configurations for both the development and UAT environments in the form of JSON files. 
+
+The release strategy started with the development environment, where all the changes to the codes and any debugging was done locally on an isolated branch from the main branch, and was then pushed onto GitHub. Unit and functional tests were carried out before pushing the edits to ensure everything was running smoothly. Once this is complete, the deployment of the development environment began, which started with developing manually triggering the workflow to ensure its deployment without any failures. Then, the code was integrated and tested in the cloud development environment with automatic deployments triggered via CI/CD. Once these were successful, we could move to the deployment of the UAT
+
+The deployment of the UAT required to first copy all the configurations made for the development environment, but now make them specific for the UAT environment. Once all the variables are configured, formal deployment is carried out. The deployment was made automatically such that whenever changes were made on my branch, it will only trigger actions on the development environment. Once all the changes are made, a pull request is made to merge my branch with the main branch, and this will allow the automatic deployment of the edits to the UAT environment for testing. Any bug fixes that need to be made are sent to the development environment and the cycle repeats.
+
+
+
 <!-- TODO: Describe how you have designed your release strategy. Include a description of the elements you need in order to deploy your code and infrastructure to each of the environments you have defined.
 -->
 

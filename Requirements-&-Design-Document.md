@@ -479,7 +479,7 @@ Testing is an integral part of the process and it ensures the functionalities of
 I performed two types of unit test:
 * Creating an account
   This is where a new account is added and is tested to ensure that every unit of code is implemented correctly, and checks that the name, account_number, balance, currency, status, and country are defined correctly. Below is the implementation of this test: 
-`def test_create_account():
+```def test_create_account():
     """
     GIVEN an Account model
     WHEN a new Account is created
@@ -491,7 +491,7 @@ I performed two types of unit test:
     assert account.account_number != None
     assert account.balance == 0.0
     assert account.status == 'Active'
-    assert account.country == 'Spain'`
+    assert account.country == 'Spain'```
 
 * Ensure that the activity status is set to its default value
   Given an Account model, when a new Account is created we have to check to make sure that the the status is defaulted to 'Active', and its implementation can be seen below:

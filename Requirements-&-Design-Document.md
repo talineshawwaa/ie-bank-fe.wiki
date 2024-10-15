@@ -486,6 +486,8 @@ I performed two types of unit test:
 
 When conducting the unit tests, it can be seen that both tests passed successfully, showing us that both units of code ran successfully and behave correctly when any information is given to them
 
+![Create Account Sequence Diagram](https://github.com/talineshawwaa/ie-bank-fe/blob/main/images/unit.png)
+
 
 2. **Functional Tests**
 A functional test focuses on testing specific features in the software as a whole. It checks the system’s functionality against specific behavior and makes sure it runs correctly from the user perspective. In my test cases, it heavily relied on ensuring the backend communication with the API runs correctly, and retrieves the data from the user as needed.
@@ -511,13 +513,16 @@ I performed the following functional tests
 
 As you can see, all the tests have passed successfully, ensuring our codes does exactly what it is intended to do, without any errors
 
+![Create Account Sequence Diagram](https://github.com/talineshawwaa/ie-bank-fe/blob/main/images/functional.png)
 
 To run the tests
 All the test
+
 ``python -m pytest -v --cov=iebank_api``
 
 
-If you want to run them individuall
+If you want to run them individual
+
 ``pytest \tests\functional\test\routes``
 
 ``pytest \tests\unit\test\routes``
@@ -525,6 +530,7 @@ If you want to run them individuall
 
 The outcome of the tests
 
+![Create Account Sequence Diagram](https://github.com/talineshawwaa/ie-bank-fe/blob/main/images/fullTests.png)
 
 
 3. **Dev and UAT testing**

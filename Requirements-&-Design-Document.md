@@ -497,7 +497,7 @@ I performed two types of unit test:
 
 When conducting the unit tests, it can be seen that both tests passed successfully, showing us that both units of code ran successfully and behave correctly when any information is given to them
 
-![Create Account Sequence Diagram](https://github.com/talineshawwaa/ie-bank-fe/blob/main/images/unit.png)
+![Create Account Sequence Diagram](https://github.com/talineshawwaa/ie-bank-fe/blob/main/images/functional.png)
 
 
 2. **Functional Tests**
@@ -524,7 +524,8 @@ I performed the following functional tests
 
 As you can see, all the tests have passed successfully, ensuring our codes does exactly what it is intended to do, without any errors
 
-![Create Account Sequence Diagram](https://github.com/talineshawwaa/ie-bank-fe/blob/main/images/functional.png)
+
+![Create Account Sequence Diagram](https://github.com/talineshawwaa/ie-bank-fe/blob/main/images/unit.png)
 
 To run the tests
 All the test

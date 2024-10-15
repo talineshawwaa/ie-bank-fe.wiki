@@ -360,6 +360,7 @@ Reference links:
 
 
 **Sequential Diagram 2**
+![Create Account Sequence Diagram](https://github.com/talineshawwaa/ie-bank-fe/blob/main/images/Sequence2.png)
 
 
 **Case 3: Deleting Account**
@@ -376,7 +377,7 @@ Reference links:
 
 
 **Sequential Diagram 3**
-
+![Create Account Sequence Diagram](https://github.com/talineshawwaa/ie-bank-fe/blob/main/images/Sequence3.png)
 
 <!-- TODO: Add at least 3 use case and sequence diagram/s and explain each use case. This sample table can be useful to qualify each use case.
 
@@ -398,11 +399,13 @@ Reference links:
 
 ### Entity relationship diagram
 
-
+![Create Account Sequence Diagram](https://github.com/talineshawwaa/ie-bank-fe/blob/main/images/ER.png)
 
 <!-- TODO: Add an entity relationship diagram that represents the data model of the system. -->
 
 ### Data flow diagram
+
+![Create Account Sequence Diagram](https://github.com/talineshawwaa/ie-bank-fe/blob/main/images/DataFlow.png)
 
 <!-- TODO: Add a data flow diagram that represents the data flow of the system. -->
 

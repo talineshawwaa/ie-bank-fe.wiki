@@ -405,7 +405,7 @@ Reference links:
 
 ### Data flow diagram
 
-![Create Account Sequence Diagram](https://github.com/talineshawwaa/ie-bank-fe/blob/main/images/DataFlow.png)
+![Create Account Sequence Diagram](https://github.com/talineshawwaa/ie-bank-fe/blob/main/images/DataFlow2.png)
 
 <!-- TODO: Add a data flow diagram that represents the data flow of the system. -->
 

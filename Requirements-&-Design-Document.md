@@ -493,6 +493,8 @@ I performed two types of unit test:
     assert account.status == 'Active'
     assert account.country == 'Spain'```
 
+
+
 * Ensure that the activity status is set to its default value
   Given an Account model, when a new Account is created we have to check to make sure that the the status is defaulted to 'Active', and its implementation can be seen below:
 

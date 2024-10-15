@@ -432,6 +432,19 @@ There should be a mockup for every different view in the application
 
 ### Environments design
 
+**LOCAL DEVELOPMENT ENVIRONMENT**
+
+This environment was used in the early stages of development, where it was mainly used to edit code, work or add the different features (to add the homepage and add the country section) and testing the functionality of the frontend and backend. This was carried out on Visual Studio Code, and all of the testings were run locally using the links provided when running npm serve build for the frontend and running the main file in the backend. As for the local servers, the frontend heavily relied on Vue.js servers, and for the bankend the Flask development server was used. It was important to start on a local environment because it is not expensive (basiclaly for free) and we can ensure that the management system works efficiently before deploying it or connecting it to a cloud environment. Every change made locally was then pushed to the main branch on my forked GitHub repository. The configurations for this environment were stored in the infrastructure repository under the file .dev.paramaters.json, so that when it is deployed we can ensure successful deployment.
+
+**CLOUD DEVELOPMENT ENVIRONMENT**
+
+This environment was hosted on Azure, and was used for shared testing and development integration. This environment enables more collaboration as once all the changes are made and deployed, tehse changes can be seen by all developers and the affect of any changes made to the code can be witnesses in a real-life context. The Azure App Service hosted the frontend and backend services within the cloud, GitHub actions were used for continuous integration and continuous deployment to automatically deploy the changes made to the frontend, backend and infrastructure to the cloud environment, and any pushes to the branch will result in an automatic deployment. This is important to ensure that all the changes are automatically saved to the cloud so that if any local failures are incurred, there is always a backup. This environment is essential so that we can form the UAT environment. To ensure successful deployment, the environment variables and secrets for the development and UAT environments were inputted into GitHub actions, so that it can facilitate the deployment to the cloud.
+
+**USER ACCEPTANCE TEST (UAT) ENVIRONMENT**
+
+This environment is created to have a controlled environment where the system undergoes validation and verification from the stakeholders so that they make sure it meets the business requirements. The system runs in isolation from the development environments. Similar to the development environment, it will have its own Azure App Services under the UAT name, and even the GitHub actions are made to be UAT-specific and triggers for this environment to deploy its pipeline. This is important to as it will help test the system from the perspective of the user and ensures that all the codes are running effectively without any errors or setbacks. It will also have its own environment, variables and secrets on GitHub, such that it is similar to the development environment, but runs in isolation, especially for the frontend where the UAT build is also done in isolation so that both frontends do not collide. The configurations for this environment were stored in the infrastructure repository under the file .uat.paramaters.json, so that when it is deployed we can ensure successful deployment.
+
+
 <!-- TODO: Describe the environments the proposed system requires: local development environment, cloud  development environment and user acceptance test environment.
 
 Describe the purpose of each environments and the components they are made of.

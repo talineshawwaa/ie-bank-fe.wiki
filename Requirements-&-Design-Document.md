@@ -469,6 +469,90 @@ The deployment of the UAT required to first copy all the configurations made for
 
 ### Test plan
 
+Testing is an integral part of the process and it ensures the functionalities of the software are operating correctly outside the development environment. I conduced three types of test, unit tests and functional tests, which primarily focused on the backend and ensured correct retrieval from the database, as well as using a User Acceptance Test (UAT) environment. 
+
+**Testing approaches**
+
+1.  Unit Tests
+    A unit test’s main aim is to test the smallest, isolated pieces of code in a software, and this ensures that the “unit” of code selected behaves correctly under different conditions.
+
+I performed two types of unit test:
+* Creating an account
+  This is where a new account is added and is tested to ensure that every unit of code is implemented correctly, and checks that the name, account_number, balance, currency, status, and country are defined correctly. Below is the implementation of this test: 
+`def test_create_account():
+    """
+    GIVEN an Account model
+    WHEN a new Account is created
+    THEN check the name, account_number, balance, currency, status, country, and created_at fields are defined correctly
+    """
+    account = Account('John Doe', '€', 'Spain')
+    assert account.name == 'John Doe'
+    assert account.currency == '€'
+    assert account.account_number != None
+    assert account.balance == 0.0
+    assert account.status == 'Active'
+    assert account.country == 'Spain'`
+
+* Ensure that the activity status is set to its default value
+  Given an Account model, when a new Account is created we have to check to make sure that the the status is defaulted to 'Active', and its implementation can be seen below:
+
+
+
+When conducting the unit tests, it can be seen that both tests passed successfully, showing us that both units of code ran successfully and behave correctly when any information is given to them
+
+
+2. Functional Tests
+A functional test focuses on testing specific features in the software as a whole. It checks the system’s functionality against specific behavior and makes sure it runs correctly from the user perspective. In my test cases, it heavily relied on ensuring the backend communication with the API runs correctly, and retrieves the data from the user as needed.
+
+I performed the following functional tests
+test_get_accounts()
+This is for retrieving an account, such that when when the '/accounts' page is requested (GET), we check the response is valid
+
+test_dummy_wrong_path()
+When a wrong path is selected, a GET request is sent to the backend and then we check if the response is valid
+  
+
+test_create_account(testing_client)
+Tests the creation of a new account when the '/accounts' page is posted to (POST)  then check the response is valid and the account is created correctly
+
+test_update_account(testing_client)
+This is related to editing the information on the account, when an account is updated (PUT) on '/accounts/<id>', we check that the response is valid and contains the updated data
+
+test_delete_account(testing_client)
+When an account is deleted (DELETE) on '/accounts/<id>', then check the account is successfully deleted
+
+test_get_single_account(testing_client) 
+When an account is retrieved (GET) on '/accounts/<id>' then check that the response is valid and contains the correct data
+
+As you can see, all the tests have passed successfully, ensuring our codes does exactly what it is intended to do, without any errors
+
+To run the tests
+
+
+The outcome of the tests
+
+
+
+3. Dev and UAT testing
+After making sure all the tests above passed, I had to conduct actual tests for the functionality of the codes in the development and UAT environment, to see if any features needed any editing and to see if any bugs were encountered so they could be edited.
+
+
+In order to ensure the success of these tests, I updated and configured the GitHub workflow conditions to align with the GitHub flow and Git feature branch workflow strategies:
+The development branch will run on any branch but the main branch as it is continuously being edited
+The UAT environment is only triggered after merging the branch to the main branch and will deploy the main branch only
+If the workflow was triggered manually, both deployments occurring at the same time
+
+I started with the Dev environment, since this environment is specific to the developers, and any bug fixes can be done instantly, without deploying it for the UAT environment. This was carried on my own branch to avoid any bug fixes, and the following tests were carried out:
+Creating an account
+Filling in the “submission form”, which helped in ensuring that the country dropdown functions correctly
+Editing an account
+Deleting an account 
+Checking the backend and database to ensure any additions, edits or deletions are reflected in the database
+
+The UAT environment is used before the web application is deployed, allowing clients to verify that all requirements are met and test different functionalities.The UAT deployment was done after all the bug fixes were carried out with the development environment, and the same tests done in the Dev environment were carried out in the UAT environment. However, when rerunning the UAT it starts from the beginning as it is just a testing platform.
+
+
+
 <!-- TODO: The following Test Plan sections contain a project-specific description of testing for this project.
 - Testing Approach: A general overview of the plan for testing the entire system is given here. Included are how each major group of software features will be tested, major testing activities, techniques, and testing tools to be used.
 - Tests to be Performed: This describe a detailed explanation of the tests that have been planned for the product.
